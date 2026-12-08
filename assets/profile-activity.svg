@@ -376,6 +376,7 @@
     <rect x="530" y="127" width="8" height="8" rx="1" fill="#263348" stroke="none"/>
     <rect x="540" y="61" width="8" height="8" rx="1" fill="#263348" stroke="none"/>
     <rect x="540" y="72" width="8" height="8" rx="1" fill="#263348" stroke="none"/>
+    <rect x="540" y="83" width="8" height="8" rx="1" fill="#263348" stroke="none"/>
     <text x="20" y="52" fill="#abbad0" font-size="11" font-weight="400" text-anchor="start">Dec</text>
     <text x="60" y="52" fill="#abbad0" font-size="11" font-weight="400" text-anchor="start">Jan</text>
     <text x="100" y="52" fill="#abbad0" font-size="11" font-weight="400" text-anchor="start">Feb</text>
